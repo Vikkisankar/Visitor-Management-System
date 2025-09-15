@@ -1,0 +1,21 @@
+# Java / Spring Boot
+target/
+*.log
+*.class
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Node.js (React frontend)
+node_modules/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
